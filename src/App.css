@@ -1,0 +1,139 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --black: #111111;
+  --pink: #ff0080;
+  --paper: #f5f3ef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--black);
+  font-family: "Inter", sans-serif;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 32px 48px;
+}
+
+/* Navigation */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+}
+
+nav span,
+h1 span {
+  color: var(--pink);
+}
+
+small {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+}
+
+/* Header */
+
+header {
+  padding: 36px 0 24px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(36px, 8vw, 100px);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+header p {
+  margin: 18px 0 0;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+/* Barplot */
+
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+rect {
+  fill: var(--black);
+}
+
+svg text {
+  fill: var(--black);
+  font-size: 12px;
+  dominant-baseline: middle;
+}
+
+.value {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.inside {
+  fill: var(--paper);
+}
+
+.percentage {
+  opacity: 0;
+}
+
+/* Hover */
+
+.bar-row:hover rect {
+  fill: var(--pink);
+}
+
+.bar-row:hover text {
+  fill: var(--pink);
+}
+
+.bar-row:hover .inside {
+  fill: var(--black);
+}
+
+.bar-row:hover .percentage {
+  opacity: 1;
+}
+
+/* Footer */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 20px;
+  font-size: 11px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  main {
+    padding: 24px 16px;
+  }
+
+  header {
+    padding: 32px 0 20px;
+  }
+
+  footer {
+    font-size: 9px;
+  }
+}
