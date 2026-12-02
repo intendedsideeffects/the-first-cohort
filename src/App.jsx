@@ -8,28 +8,22 @@ export default function App() {
 
   return (
     <main>
-      <nav>
-        <strong>
-          D3 <span>♥</span> React
-        </strong>
-        <small>COHORT 01</small>
-      </nav>
-
       <header>
-        <h1>
-          The first cohort<span>.</span>
-        </h1>
-        <p>
-          {total} students. {data.length} countries.
-        </p>
+        <div className="eyebrow">D3 loves React</div>
+
+        <h1>The first cohort</h1>
+
+        <div className="subtitle">
+          <span>Students by country</span>
+          <span>
+            {total} students / {data.length} countries
+          </span>
+        </div>
       </header>
 
       <Barplot data={data} total={total} />
 
-      <footer>
-        <span>Number of students by country</span>
-        <span>Source: D3 loves React</span>
-      </footer>
+      <footer>Source: D3 loves React</footer>
     </main>
   );
 }
